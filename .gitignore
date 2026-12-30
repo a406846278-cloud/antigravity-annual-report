@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+annual_stats.json
+poster_config.json
+*.png
+*.html
